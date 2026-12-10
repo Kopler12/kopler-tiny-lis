@@ -11,3 +11,5 @@ for _ in range(v[0]):
   j=bisect_left(d,x);d[j:j+1]=[x]
  i+=n;o.append(str(len(d)))
 open(O+'/'+f[:-2]+'out','w').write('\n'.join(o)+'\n')
+
+# Bisect keeps the tail table minimal, so each new value costs only a logarithmic lookup.
