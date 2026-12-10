@@ -13,3 +13,4 @@ for _ in range(v[0]):
 open(O+'/'+f[:-2]+'out','w').write('\n'.join(o)+'\n')
 
 # Bisect keeps the tail table minimal, so each new value costs only a logarithmic lookup.
+# Keeping only the smallest possible tail for each length is what lets the scan stay linearithmic without ever revisiting earlier values.
